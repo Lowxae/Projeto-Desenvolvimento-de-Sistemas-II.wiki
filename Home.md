@@ -14,7 +14,7 @@ local. Possibilidade de coleta de dados para melhoria contínua de serviço ou p
 ### 3. A descrição sucinta do produto de software que será produzido:
 
 ```
-Desenvolvimento de uma aplicação web que funciona como um repositório universal de opiniões e notas sobre produtos ou serviços disponíveis.``
+Desenvolvimento de uma aplicação web que funciona como um repositório universal de opiniões e notas sobre produtos ou serviços disponíveis.
 ```
 
 ### 4. Identifique os clientes, usuários e demais envolvidos/impactados com o produto:
