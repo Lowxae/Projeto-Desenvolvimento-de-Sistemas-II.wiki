@@ -90,7 +90,14 @@ da satisfação dos usuários.
 **Postar Anúncio:** 
 ```
 O anunciante acessa o site seleciona qual produto ou serviço o anúncio receberá. O site calcula
- o valor e direciona o anunciante para o site de pagamento terceiro. O anunciante insere as 
+o valor e direciona o anunciante para o site de pagamento terceiro. O anunciante insere as 
 informações que deverão conter no anúncio. O site confirma o pagamento e realiza a postagem do anúncio. 
+```
+
+**Analisar Postagem:**
+```
+O site filtra as avaliações buscando por conteúdos indesejados. O gerente do sistema acessa as avaliações 
+que foram filtradas pelo site e decide se a mesma infringe alguma política da comunidade. O site, 
+baseado na escolha do gerente, torna pública ou exclui a avaliação.
 ```
 
