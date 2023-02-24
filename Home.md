@@ -32,4 +32,5 @@ filtros bloqueadores de conteúdos ofensivos ou ilícitos, critério de avaliaç
 para armazenar grande número de comentários e notas.
 ```
 
-![](https://imgur.com/a/yXm8Y8W)
+### Modelo de caso de uso:
+<img width="884" alt="screenshot_1" src="https://user-images.githubusercontent.com/85071213/221245235-b0107dad-f9e9-426b-ab68-e343fb20cb97.png">
