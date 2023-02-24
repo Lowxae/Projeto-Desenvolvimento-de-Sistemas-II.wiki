@@ -98,6 +98,12 @@ informações que deverão conter no anúncio. O site confirma o pagamento e rea
 ```
 O site filtra as avaliações buscando por conteúdos indesejados. O gerente do sistema acessa as avaliações 
 que foram filtradas pelo site e decide se a mesma infringe alguma política da comunidade. O site, 
-baseado na escolha do gerente, torna pública ou exclui a avaliação.
+baseado na escolha do gerente, torna pública ou exclui a avaliação. O site notifica o usuário.
+```
+
+**Editar Avaliações:**
+```
+O gerente de sistema modifica alguma avaliação que contenha alguma informação incorreta ou imprópria. O site 
+altera a avaliação e adiciona um alerta com relação a modificação feita.
 ```
 
