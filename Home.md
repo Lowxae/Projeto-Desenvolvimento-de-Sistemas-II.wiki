@@ -114,8 +114,10 @@ Prioridade: Essencial
 O sistema deve prever acessibilidade com funções como transformação de texto em som para deficientes visuais, utilizar cores que não dificultem a leitura de pessoas com daltonismo, incluir opções para pesquisa com voz no caso de pessoas com deficiências visuais e motoras e possuir um design intuitivo. 
 
 ### Confiabilidade 
-**Facilidade de recuperação** 
+**Facilidade de recuperação**
+ 
 Caso ocorra um erro inesperado no sistema de avaliações ou anúncios, o sistema deve ser capaz de buscar maneiras para resolver o problema por meio de protocolos locais, de modo a poder prosseguir com o fluxo normal.  
 
-**Desempenho** 
+**Desempenho**
+ 
 O sistema deve possibilitar um grande número de acessos simultâneo. O site também deve estar preparado para lidar com datas importantes para o comércio (Black Friday, Natal, Semana do consumidor) onde o fluxo de acessos geralmente é maior.  
